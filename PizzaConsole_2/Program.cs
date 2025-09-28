@@ -171,7 +171,7 @@ namespace PizzaConsole_2
                     command = int.Parse(Console.ReadLine());
                     if (command < 0 || command > 1)
                     {
-                        throw new Exception("Write a number netween 0 and 1");
+                        throw new Exception("Write a number between 0 and 1");
                     }
                     else break;
                 }
@@ -237,7 +237,7 @@ namespace PizzaConsole_2
             }
             else
             {
-                Console.WriteLine("Choose type of sratching\n0 - Delete by name\n1 - Delete by index");
+                Console.WriteLine("Choose type of searching\n0 - Delete by name\n1 - Delete by index");
 
                 while (true)
                 {
@@ -246,7 +246,7 @@ namespace PizzaConsole_2
                         command = int.Parse(Console.ReadLine());
                         if (command < 0 || command > 1)
                         {
-                            throw new Exception("Write a number netween 0 and 1");
+                            throw new Exception("Write a number between 0 and 1");
                         }
                         else
                         {
@@ -264,7 +264,7 @@ namespace PizzaConsole_2
         static int GetIndex()
         {
             int command;
-            Console.WriteLine($"Write a number netween {0} and {pizzas.Count - 1}");
+            Console.WriteLine($"Write a number between {0} and {pizzas.Count - 1}");
             while (true)
             {
                 try
@@ -272,7 +272,7 @@ namespace PizzaConsole_2
                     command = int.Parse(Console.ReadLine());
                     if (command < 0 || command >= pizzas.Count)
                     {
-                        throw new Exception($"Write a number netween {0} and {pizzas.Count - 1}");
+                        throw new Exception($"Write a number between {0} and {pizzas.Count - 1}");
                     }
                     else
                     {
